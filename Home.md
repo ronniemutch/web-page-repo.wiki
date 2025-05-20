@@ -1,8 +1,10 @@
 # Welcome to the web-page-repo wiki!
 
-What is Lorem Ipsum?
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+Sit ye doon an tak it easy, things dinna need tae be rushed. Sometimes ye’ve tae bide yer time and let things come aboot in their ain way. If ye try an’ push too hard, ye’ll end up goin’ backwards. Keep a steady hand and dinna fash yersel' ower things ye canna control. When stuff feels a bittie heavy, tak a wee breather and find yer feet again.
 
-Why do we use it?
-It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
+There’s times when things jist click – like a bolt fae the blue. Ye dinna aye ken why, but it works. That’s life for ye – full o’ wee surprises, guid and ill. Keep yer chin up and yer lugs open. Ye’ll hear fit ye need if ye listen proper.
+
+Folk’ll aye hae their ain wyes o’ daein things. Some like tae rush in, ithers tak the lang road roon. Either wye, as lang’s ye’re movin’ forward, ye’re daein fine. Dinna compare yersel’ tae ither fowk – their path’s nae yours.
+
+When things get tough, dinna forget the folk ye’ve got by yer side. A kind word or a quiet cuppie can mak a’ the difference. And mind – there’s aye a brighter morn efter a dark nicht.
 
